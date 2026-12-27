@@ -2,9 +2,11 @@
 
 <div align="center">
 
+
 <a href="https://github.com/rohitcoding111">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=27&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=950&height=120&lines=Hi+%F0%9F%91%8B%2C+I'm+Rohit+Pandey;AI+Full-Stack+Developer+%7C+MERN+%7C+Next.js;Agentic+AI+Builder+%7C+DevOps+%26+Cloud;Shipping+LearnHub+%7C+Open-Source+Dev+Tools" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=27&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=950&height=180&lines=Hi+%F0%9F%91%8B%2C+I'm+Rohit+Pandey;AI+Full-Stack+Developer+%7C+MERN+%7C+Next.js;Agentic+AI+Builder+%7C+DevOps+%26+Cloud;Shipping+LearnHub+%7C+Open-Source+Dev+Tools" alt="Typing SVG"/>
 </a>
+
 
 <h3>AI Full-Stack Developer | Agentic AI | DevOps &amp; Cloud | Open Source</h3>
 
